@@ -1,222 +1,38 @@
-<div align="center">
-
-# 👋 Hey, I'm Gurpreet Singh
-
-### AI & Full-Stack Developer | CSE Student
-
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Building+AI-powered+applications;Exploring+Generative+AI+%26+Machine+Learning;RAG+%26+Agentic+AI;Full-Stack+Development)](https://git.io/typing-svg)
-
-<table align="center">
-  <tr>
-    <td align="center" bgcolor="#161B22">
-      <strong>
-        <font color="#58A6FF">AI / ML</font>
-        &nbsp;•&nbsp;
-        <font color="#58A6FF">Generative AI</font>
-        &nbsp;•&nbsp;
-        <font color="#58A6FF">RAG</font>
-        &nbsp;•&nbsp;
-        <font color="#58A6FF">Full-Stack</font>
-        &nbsp;•&nbsp;
-        <font color="#58A6FF">Backend</font>
-      </strong>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<a href="https://github.com/Guru2907">
-  <img src="https://img.shields.io/badge/GitHub-Guru2907-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/gurpreet-singh29/">
-  <img src="https://img.shields.io/badge/LinkedIn-Gurpreet_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:gurpreetsingh200529@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## 🚀 About Me
-
-I'm a Computer Science Engineering student interested in building
-practical software and AI-powered applications.
-
-- 🤖 Exploring **Generative AI, Machine Learning & AI Engineering**
-- 🧠 Working with **RAG, Agentic AI, LLMs & AI APIs**
-- 💻 Building full-stack applications with **React, Node.js & FastAPI**
-- ⚙️ Interested in **backend engineering, system design & software engineering**
-- 📚 Strengthening **DSA and problem-solving skills**
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages & Web
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
-</p>
-
-### ⚛️ Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind" />
-</p>
-
-### ⚙️ Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
-</p>
-
-### 🗄️ Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres" />
-</p>
-
-### 🤖 AI / Machine Learning
-
-<p>
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine_Learning-0F9D58?style=flat-square" />
-  <img src="https://img.shields.io/badge/RAG-0A66C2?style=flat-square" />
-  <img src="https://img.shields.io/badge/Agentic_AI-6A5ACD?style=flat-square" />
-  <img src="https://img.shields.io/badge/LangGraph-1C1C1C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" />
-  <img src="https://img.shields.io/badge/IBM_watsonx.ai-052FAD?style=flat-square&logo=ibm&logoColor=white" />
-</p>
-
-### 🔧 Tools & Engineering
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square" />
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 💼 HireTrack
-
-**AI-Powered Job Application Tracker**
-
-A full-stack MERN application with secure authentication,
-ownership-scoped authorization and an AI-powered resume–JD matcher
-using Gemini.
-
-**What I built**
-
-- 🔐 JWT authentication & ownership-based access control
-- 🤖 AI resume–JD matching with Gemini
-- 📄 Server-side PDF text extraction
-- 🛡️ API rate limiting & secure session handling
-- 🧪 Jest tests & GitHub Actions CI
-
-**Tech:** `React` `Node.js` `Express` `MongoDB` `Gemini API` `JWT`
-
-<p>
-  <a href="https://github.com/Guru2907/HireTrack">
-    <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://hiretrack-black.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
-### 🧠 Orbit AI
-
-**RAG-Powered SaaS Support Assistant**
-
-A full-stack AI support application that retrieves relevant
-documentation and uses it to generate grounded responses.
-
-**What I built**
-
-- 🔎 Semantic document retrieval with ChromaDB
-- 🧠 Gemini-powered embeddings & generation
-- 🎯 Retrieval relevance thresholding
-- 🔐 JWT authentication & bcrypt
-- 🗄️ PostgreSQL persistence
-- ☁️ Deployed frontend and backend architecture
-
-**Tech:** `Python` `FastAPI` `React` `Gemini` `ChromaDB` `PostgreSQL`
-
-<p>
-  <a href="https://github.com/Guru2907/Orbit-AI">
-    <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://orbit-ai-flowspace.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="./profile/stats.svg" />
-
-<img height="180" src="./profile/top-langs.svg" />
-
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Guru2907/Guru2907/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Guru2907/Guru2907/output/github-snake.svg"
-  />
-  <img
-    alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/Guru2907/Guru2907/output/github-snake.svg"
-  />
+  <source media="(max-width: 700px)" srcset="./assets/header-phone.svg">
+  <img src="./assets/header.svg" width="100%" alt="Gurpreet Singh. Full-stack engineer building with LLMs. I design it, build it, break it, then ship it. Available now for an internship or a full-time role. 384 commits in 2026.">
 </picture>
 
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/gurpreet-singh29/"><img src="./assets/linkedin.svg" height="44" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:gurpreetsingh200529@gmail.com"><img src="./assets/email.svg" height="44" alt="Email"></a>
+</p>
 
----
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/breach-phone.svg">
+  <img src="./assets/breach.svg" width="100%" alt="Breach protocol panel listing five projects. AgentGate: 10/10 hostile emails where nothing harmful got out. RailVigil: 561 photos collected, 247 of them from India. KarzSamjho: 15/15 team-made demo offers right, in one run. Orbit AI: 259 backend tests, all offline. HireTrack: 345 backend test cases, AI mocked.">
+</picture>
 
-<div align="center">
+<p align="center">
+  <a href="https://agent-gate-zeta.vercel.app"><img src="./assets/card-agentgate.svg" width="410" alt="AgentGate: a permission gate between an AI assistant and Gmail. Python, FastAPI, MCP, React, TypeScript."></a>
+  <a href="https://railvigil.vercel.app"><img src="./assets/card-railvigil.svg" width="410" alt="RailVigil: finds encroachments on railway land in photos. Team of 3, led by me. Python, YOLOv8, FastAPI, PostGIS, React."></a>
+  <a href="https://karzsamjho.vercel.app"><img src="./assets/card-karzsamjho.svg" width="410" alt="KarzSamjho: tells people who can't read loan terms what a loan really costs, out loud in Hindi. Team of 4, led by me. Python, FastAPI, PostgreSQL, React, Groq, Gemini."></a>
+  <a href="https://orbit-ai-flowspace.vercel.app"><img src="./assets/card-orbit-ai.svg" width="410" alt="Orbit AI: a RAG support bot that checks the docs before it answers. Python, FastAPI, Chroma, PostgreSQL, Gemini."></a>
+  <a href="https://hiretrack-black.vercel.app"><img src="./assets/card-hiretrack.svg" width="410" alt="HireTrack: a job tracker that matches your resume to the job. React, Express, MongoDB, Gemini, Groq."></a>
+  <img src="./assets/card-languages.svg" width="410" alt="Languages by code size in the public repos I worked on in 2026: Python 63%, TypeScript 18%, JavaScript 17%.">
+</p>
 
-## 🤝 Let's Connect
+<p align="center">
+  <img src="./assets/source.svg" height="36" alt="Source code:">
+  <a href="https://github.com/Guru2907/AgentGate"><img src="./assets/code-agentgate.svg" height="36" alt="AgentGate code"></a>
+  <a href="https://github.com/Guru2907/RailVigil"><img src="./assets/code-railvigil.svg" height="36" alt="RailVigil code"></a>
+  <a href="https://github.com/Guru2907/karzsamjho"><img src="./assets/code-karzsamjho.svg" height="36" alt="KarzSamjho code"></a>
+  <a href="https://github.com/Guru2907/Orbit-AI"><img src="./assets/code-orbit-ai.svg" height="36" alt="Orbit AI code"></a>
+  <a href="https://github.com/Guru2907/HireTrack"><img src="./assets/code-hiretrack.svg" height="36" alt="HireTrack code"></a>
+</p>
 
-<a href="https://www.linkedin.com/in/gurpreet-singh29/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:gurpreetsingh200529@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br><br>
-
-### 🚀 Learn. Build. Ship. Repeat.
-
-</div>
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/route-phone.svg">
+  <img src="./assets/route.svg" width="100%" alt="Map of my commit days from 26 July to 31 December 2026, joined in order: 384 commits on 45 days, 40 on the best day.">
+</picture>
